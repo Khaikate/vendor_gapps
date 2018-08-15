@@ -20,6 +20,7 @@ DEVICE_PACKAGE_OVERLAYS += \
 PRODUCT_PACKAGES += \
     com.google.android.maps \
     com.google.android.media.effects
+
 ifeq ($(IS_PHONE),true)
 PRODUCT_PACKAGES += \
     com.google.android.dialer.support
@@ -27,11 +28,26 @@ endif
 
 # app
 PRODUCT_PACKAGES += \
+    CalculatorGoogle \
+    Chrome \
     FaceLock \
     GoogleContactsSyncAdapter \
     GoogleExtShared \
     GoogleTTS \
+    LatinIMEGooglePrebuilt \
+    PrebuiltDeskClockGoogle \
     talkback
+
+ifeq ($(IS_PHONE),true)
+PRODUCT_PACKAGES += \
+    PrebuiltBugle
+endif
+
+ifeq ($(TARGET_MINIMAL_APPS),false)
+PRODUCT_PACKAGES += \
+    CalendarGooglePrebuilt \
+    Photos
+endif
 
 # priv-app
 PRODUCT_PACKAGES += \
@@ -39,6 +55,7 @@ PRODUCT_PACKAGES += \
     ConfigUpdater \
     ConnMetrics \
     GoogleBackupTransport \
+    GoogleContacts \
     GoogleExtServices \
     GoogleFeedback \
     GoogleOneTimeInitializer \
@@ -49,3 +66,13 @@ PRODUCT_PACKAGES += \
     PrebuiltGmsCore \
     SetupWizard \
     StorageManagerGoogle
+
+ifeq ($(IS_PHONE),true)
+PRODUCT_PACKAGES += \
+    GoogleDialer
+endif
+
+ifeq ($(TARGET_MINIMAL_APPS),false)
+PRODUCT_PACKAGES += \
+    Velvet
+endif
