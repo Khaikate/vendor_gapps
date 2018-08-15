@@ -8,7 +8,6 @@ PRODUCT_COPY_FILES += \
     vendor/gapps/etc/permissions/privapp-permissions-aosp_wahoo.xml:system/etc/permissions/privapp-permissions-aosp_wahoo.xml \
     vendor/gapps/etc/permissions/privapp-permissions-google.xml:system/etc/permissions/privapp-permissions-google.xml \
     vendor/gapps/etc/permissions/privapp-permissions-wahoo.xml:system/etc/permissions/privapp-permissions-wahoo.xml \
-    vendor/gapps/etc/sysconfig/framework-sysconfig.xml:system/etc/sysconfig/framework-sysconfig.xml \
     vendor/gapps/etc/sysconfig/google.xml:system/etc/sysconfig/google.xml \
     vendor/gapps/etc/sysconfig/google_build.xml:system/etc/sysconfig/google_build.xml \
     vendor/gapps/etc/sysconfig/nexus.xml:system/etc/sysconfig/nexus.xml \
