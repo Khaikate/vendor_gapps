@@ -12,6 +12,7 @@ PRODUCT_COPY_FILES += \
     vendor/gapps/etc/sysconfig/google_build.xml:system/etc/sysconfig/google_build.xml \
     vendor/gapps/etc/sysconfig/nexus.xml:system/etc/sysconfig/nexus.xml \
     vendor/gapps/etc/sysconfig/whitelist_com.android.omadm.service.xml:system/etc/sysconfig/whitelist_com.android.omadm.service.xml \
+    vendor/gapps/etc/sysconfig/google-hiddenapi-package-whitelist.xml:system/etc/sysconfig/google-hiddenapi-package-whitelist.xml \
     vendor/gapps/etc/preferred-apps/google.xml:system/etc/preferred-apps/google.xml
 
 ifeq ($(IS_PHONE),true)
