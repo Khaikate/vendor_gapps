@@ -28,7 +28,7 @@ endif
 
 # app
 PRODUCT_PACKAGES += \
-    CalculatorGoogle \
+    CalculatorGooglePrebuilt \
     Chrome \
     FaceLock \
     GoogleContactsSyncAdapter \
