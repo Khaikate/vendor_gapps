@@ -19,7 +19,8 @@ DEVICE_PACKAGE_OVERLAYS += \
 # framework
 PRODUCT_PACKAGES += \
     com.google.android.maps \
-    com.google.android.media.effects
+    com.google.android.media.effects \
+    com.google.widevine.software.drm
 
 ifeq ($(IS_PHONE),true)
 PRODUCT_PACKAGES += \
@@ -31,6 +32,7 @@ PRODUCT_PACKAGES += \
     CalculatorGooglePrebuilt \
     Chrome \
     FaceLock \
+    GoogleCalendarSyncAdapter \
     GoogleContactsSyncAdapter \
     GoogleExtShared \
     GoogleTTS \
@@ -51,9 +53,9 @@ endif
 
 # priv-app
 PRODUCT_PACKAGES += \
+    AndroidMigratePrebuilt \
     AndroidPlatformServices \
     ConfigUpdater \
-    ConnMetrics \
     GoogleBackupTransport \
     GoogleContacts \
     GoogleExtServices \
@@ -63,9 +65,10 @@ PRODUCT_PACKAGES += \
     GooglePartnerSetup \
     GoogleServicesFramework \
     Phonesky \
-    PrebuiltGmsCore \
+    PrebuiltGmsCorePi \
     SetupWizard \
-    StorageManagerGoogle
+    StorageManagerGoogle \
+    Turbo
 
 ifeq ($(IS_PHONE),true)
 PRODUCT_PACKAGES += \
