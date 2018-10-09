@@ -14,7 +14,7 @@ $(call inherit-product, vendor/gapps/common-blobs.mk)
 
 # Include package overlays
 DEVICE_PACKAGE_OVERLAYS += \
-    vendor/gapps/overlay/
+    vendor/gapps/overlay/common/
 
 # framework
 PRODUCT_PACKAGES += \
