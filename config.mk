@@ -31,7 +31,6 @@ endif
 # app
 PRODUCT_PACKAGES += \
     CalculatorGooglePrebuilt \
-    Chrome \
     FaceLock \
     GoogleCalendarSyncAdapter \
     GoogleContactsSyncAdapter \
@@ -49,7 +48,8 @@ endif
 ifeq ($(TARGET_MINIMAL_APPS),false)
 PRODUCT_PACKAGES += \
     CalendarGooglePrebuilt \
-    Photos
+    Photos \
+    Chrome
 endif
 
 # priv-app
