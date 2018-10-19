@@ -46,6 +46,12 @@ PRODUCT_PACKAGES += \
 endif
 
 ifeq ($(TARGET_MINIMAL_APPS),false)
+
+ifeq ($(TARGET_INCLUDE_STOCK_ARCORE),true)
+PRODUCT_PACKAGES += \
+    arcore
+endif
+
 PRODUCT_PACKAGES += \
     CalendarGooglePrebuilt \
     Photos \

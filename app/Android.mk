@@ -1,5 +1,16 @@
 LOCAL_PATH := $(call my-dir)
 
+ifeq ($(TARGET_INCLUDE_STOCK_ARCORE),true)
+include $(CLEAR_VARS)
+LOCAL_MODULE := arcore
+LOCAL_MODULE_TAGS := optional
+LOCAL_SRC_FILES := arcore/arcore.apk
+LOCAL_CERTIFICATE := PRESIGNED
+LOCAL_MODULE_CLASS := APPS
+LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
+include $(BUILD_PREBUILT)
+endif
+
 include $(CLEAR_VARS)
 LOCAL_MODULE := CalculatorGooglePrebuilt
 LOCAL_MODULE_TAGS := optional
