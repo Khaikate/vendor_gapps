@@ -60,7 +60,6 @@ endif
 
 # priv-app
 PRODUCT_PACKAGES += \
-    AndroidMigratePrebuilt \
     AndroidPlatformServices \
     ConfigUpdater \
     GoogleBackupTransport \
