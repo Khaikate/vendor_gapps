@@ -69,6 +69,7 @@ PRODUCT_PACKAGES += \
     GoogleOneTimeInitializer \
     GooglePackageInstaller \
     GooglePartnerSetup \
+    GoogleRestore \
     GoogleServicesFramework \
     Phonesky \
     PrebuiltGmsCorePi \
