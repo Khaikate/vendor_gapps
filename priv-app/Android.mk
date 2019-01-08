@@ -149,7 +149,7 @@ include $(BUILD_PREBUILT)
 include $(CLEAR_VARS)
 LOCAL_MODULE := PrebuiltGmsCorePi
 LOCAL_MODULE_TAGS := optional
-LOCAL_SRC_FILES := PrebuiltGmsCorePi/$(TARGET_GAPPS_ARCH)/PrebuiltGmsCorePi.apk
+LOCAL_SRC_FILES := PrebuiltGmsCorePi/PrebuiltGmsCorePi.apk
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_MODULE_CLASS := APPS
 LOCAL_PRIVILEGED_MODULE := true
