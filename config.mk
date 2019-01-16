@@ -75,14 +75,10 @@ PRODUCT_PACKAGES += \
     PrebuiltGmsCorePi \
     SetupWizard \
     StorageManagerGoogle \
-    Turbo
+    Turbo \
+    Velvet
 
 ifeq ($(IS_PHONE),true)
 PRODUCT_PACKAGES += \
     GoogleDialer
-endif
-
-ifeq ($(TARGET_MINIMAL_APPS),false)
-PRODUCT_PACKAGES += \
-    Velvet
 endif
