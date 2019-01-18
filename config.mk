@@ -67,7 +67,6 @@ PRODUCT_PACKAGES += \
     GoogleExtServices \
     GoogleFeedback \
     GoogleOneTimeInitializer \
-    GooglePackageInstaller \
     GooglePartnerSetup \
     GoogleRestore \
     GoogleServicesFramework \
