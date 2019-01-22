@@ -32,7 +32,6 @@ endif
 PRODUCT_PACKAGES += \
     CalculatorGooglePrebuilt \
     FaceLock \
-    GoogleCalendarSyncAdapter \
     GoogleContactsSyncAdapter \
     GoogleExtShared \
     GoogleTTS \
