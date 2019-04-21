@@ -183,7 +183,11 @@ include $(BUILD_PREBUILT)
 include $(CLEAR_VARS)
 LOCAL_MODULE := Velvet
 LOCAL_MODULE_TAGS := optional
+ifeq ($(TARGET_USE_OLD_GAPPS),true)
+LOCAL_SRC_FILES := Velvet/Velvet_old.apk
+else
 LOCAL_SRC_FILES := Velvet/Velvet.apk
+endif
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_MODULE_CLASS := APPS
 LOCAL_PRIVILEGED_MODULE := true
