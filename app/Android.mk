@@ -43,7 +43,11 @@ include $(BUILD_PREBUILT)
 include $(CLEAR_VARS)
 LOCAL_MODULE := FaceLock
 LOCAL_MODULE_TAGS := optional
+ifeq ($(TARGET_MINIMAL_APPS),true)
+LOCAL_SRC_FILES := FaceLock/FaceLock_old.apk
+else
 LOCAL_SRC_FILES := FaceLock/FaceLock.apk
+endif
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_MODULE_CLASS := APPS
 LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
@@ -74,7 +78,7 @@ include $(BUILD_PREBUILT)
 include $(CLEAR_VARS)
 LOCAL_MODULE := GoogleTTS
 LOCAL_MODULE_TAGS := optional
-ifeq ($(TARGET_USE_OLD_GAPPS),true)
+ifeq ($(TARGET_MINIMAL_APPS),true)
 LOCAL_SRC_FILES := GoogleTTS/$(TARGET_GAPPS_ARCH)/GoogleTTS_old.apk
 else
 LOCAL_SRC_FILES := GoogleTTS/$(TARGET_GAPPS_ARCH)/GoogleTTS.apk
@@ -108,7 +112,7 @@ include $(BUILD_PREBUILT)
 include $(CLEAR_VARS)
 LOCAL_MODULE := PrebuiltBugle
 LOCAL_MODULE_TAGS := optional
-ifeq ($(TARGET_USE_OLD_GAPPS),true)
+ifeq ($(TARGET_MINIMAL_APPS),true)
 LOCAL_SRC_FILES := PrebuiltBugle/$(TARGET_GAPPS_ARCH)/PrebuiltBugle_old.apk
 else
 LOCAL_SRC_FILES := PrebuiltBugle/$(TARGET_GAPPS_ARCH)/PrebuiltBugle.apk
@@ -132,7 +136,7 @@ include $(BUILD_PREBUILT)
 include $(CLEAR_VARS)
 LOCAL_MODULE := talkback
 LOCAL_MODULE_TAGS := optional
-ifeq ($(TARGET_USE_OLD_GAPPS),true)
+ifeq ($(TARGET_MINIMAL_APPS),true)
 LOCAL_SRC_FILES := talkback/talkback_old.apk
 else
 LOCAL_SRC_FILES := talkback/talkback.apk
