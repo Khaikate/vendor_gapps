@@ -31,6 +31,7 @@ endif
 # app
 PRODUCT_PACKAGES += \
     CalculatorGooglePrebuilt \
+    FaceLock \
     GoogleContactsSyncAdapter \
     GoogleExtShared \
     LatinIMEGooglePrebuilt \
@@ -52,7 +53,6 @@ PRODUCT_PACKAGES += \
     CalendarGooglePrebuilt \
     Photos \
     Chrome \
-    FaceLock \
     GoogleTTS \
     talkback
 endif
