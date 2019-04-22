@@ -31,13 +31,10 @@ endif
 # app
 PRODUCT_PACKAGES += \
     CalculatorGooglePrebuilt \
-    FaceLock \
     GoogleContactsSyncAdapter \
     GoogleExtShared \
-    GoogleTTS \
     LatinIMEGooglePrebuilt \
-    PrebuiltDeskClockGoogle \
-    talkback
+    PrebuiltDeskClockGoogle
 
 ifeq ($(IS_PHONE),true)
 PRODUCT_PACKAGES += \
@@ -54,7 +51,10 @@ endif
 PRODUCT_PACKAGES += \
     CalendarGooglePrebuilt \
     Photos \
-    Chrome
+    Chrome \
+    FaceLock \
+    GoogleTTS \
+    talkback
 endif
 
 # priv-app
