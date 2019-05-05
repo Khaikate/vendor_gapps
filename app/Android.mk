@@ -34,7 +34,7 @@ include $(BUILD_PREBUILT)
 include $(CLEAR_VARS)
 LOCAL_MODULE := Chrome
 LOCAL_MODULE_TAGS := optional
-LOCAL_SRC_FILES := Chrome/Chrome.apk
+LOCAL_SRC_FILES := Chrome/$(TARGET_GAPPS_ARCH)/Chrome.apk
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_MODULE_CLASS := APPS
 LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
@@ -78,8 +78,12 @@ include $(BUILD_PREBUILT)
 include $(CLEAR_VARS)
 LOCAL_MODULE := GoogleTTS
 LOCAL_MODULE_TAGS := optional
+ifeq ($(TARGET_GAPPS_ARCH),arm)
 ifeq ($(TARGET_MINIMAL_APPS),true)
-LOCAL_SRC_FILES := GoogleTTS/$(TARGET_GAPPS_ARCH)/GoogleTTS_old.apk
+LOCAL_SRC_FILES := GoogleTTS/arm/GoogleTTS_old.apk
+else
+LOCAL_SRC_FILES := GoogleTTS/arm/GoogleTTS.apk
+endif 
 else
 LOCAL_SRC_FILES := GoogleTTS/$(TARGET_GAPPS_ARCH)/GoogleTTS.apk
 endif
@@ -112,8 +116,12 @@ include $(BUILD_PREBUILT)
 include $(CLEAR_VARS)
 LOCAL_MODULE := PrebuiltBugle
 LOCAL_MODULE_TAGS := optional
+ifeq ($(TARGET_GAPPS_ARCH),arm)
 ifeq ($(TARGET_MINIMAL_APPS),true)
-LOCAL_SRC_FILES := PrebuiltBugle/$(TARGET_GAPPS_ARCH)/PrebuiltBugle_old.apk
+LOCAL_SRC_FILES := PrebuiltBugle/arm/PrebuiltBugle_old.apk
+else
+LOCAL_SRC_FILES := PrebuiltBugle/arm/PrebuiltBugle.apk
+endif
 else
 LOCAL_SRC_FILES := PrebuiltBugle/$(TARGET_GAPPS_ARCH)/PrebuiltBugle.apk
 endif
