@@ -59,15 +59,16 @@ endif
 
 # priv-app
 PRODUCT_PACKAGES += \
+    AndroidMigratePrebuilt \
     AndroidPlatformServices \
     ConfigUpdater \
+    ConnMetrics \
     GoogleBackupTransport \
     GoogleContacts \
     GoogleExtServices \
     GoogleFeedback \
     GoogleOneTimeInitializer \
     GooglePartnerSetup \
-    GoogleRestore \
     GoogleServicesFramework \
     Phonesky \
     PrebuiltGmsCorePi \
