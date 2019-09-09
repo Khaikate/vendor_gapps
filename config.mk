@@ -8,8 +8,6 @@ $(error "GAPPS: Only arm and arm64 are allowed")
 endif
 endif
 
-TARGET_MINIMAL_APPS ?= false
-
 $(call inherit-product, vendor/gapps/common-blobs.mk)
 
 # Include package overlays
@@ -42,8 +40,6 @@ PRODUCT_PACKAGES += \
     PrebuiltBugle
 endif
 
-ifeq ($(TARGET_MINIMAL_APPS),false)
-
 ifeq ($(TARGET_INCLUDE_STOCK_ARCORE),true)
 PRODUCT_PACKAGES += \
     arcore
@@ -55,7 +51,6 @@ PRODUCT_PACKAGES += \
     Chrome \
     GoogleTTS \
     talkback
-endif
 
 # priv-app
 PRODUCT_PACKAGES += \
