@@ -17,9 +17,7 @@ DEVICE_PACKAGE_OVERLAYS += \
 
 # framework
 PRODUCT_PACKAGES += \
-    com.google.android.maps \
-    com.google.android.media.effects \
-    com.google.widevine.software.drm
+    com.google.android.maps
 
 ifeq ($(IS_PHONE),true)
 PRODUCT_PACKAGES += \
@@ -27,14 +25,6 @@ PRODUCT_PACKAGES += \
 endif
 
 # app
-PRODUCT_PACKAGES += \
-    CalculatorGooglePrebuilt \
-    FaceLock \
-    GoogleContactsSyncAdapter \
-    GoogleExtShared \
-    LatinIMEGooglePrebuilt \
-    PrebuiltDeskClockGoogle
-
 ifeq ($(IS_PHONE),true)
 PRODUCT_PACKAGES += \
     PrebuiltBugle
@@ -46,11 +36,21 @@ PRODUCT_PACKAGES += \
 endif
 
 PRODUCT_PACKAGES += \
+    CalculatorGooglePrebuilt \
     CalendarGooglePrebuilt \
-    Photos \
     Chrome \
+    GoogleContacts \
+    GoogleContactsSyncAdapter \
     GoogleTTS \
-    talkback
+    LatinIMEGooglePrebuilt \
+    LocationHistoryPrebuilt \
+    MarkupGoogle \
+    Photos \
+    PrebuiltDeskClockGoogle \
+    SoundAmplifierPrebuilt \
+    SoundPickerPrebuilt \
+    talkback \
+    WebViewGoogle
 
 # priv-app
 PRODUCT_PACKAGES += \
@@ -58,19 +58,20 @@ PRODUCT_PACKAGES += \
     AndroidPlatformServices \
     ConfigUpdater \
     ConnMetrics \
-    GoogleBackupTransport \
-    GoogleContacts \
-    GoogleExtServices \
+    GoogleDialer \
     GoogleFeedback \
-    GoogleOneTimeInitializer \
     GooglePartnerSetup \
     GoogleServicesFramework \
     Phonesky \
-    PrebuiltGmsCorePi \
-    SetupWizard \
-    StorageManagerGoogle \
-    Turbo \
-    Velvet
+    PixelSetupWizard \
+    PrebuiltGmsCoreQt \
+    ScribePrebuilt \
+    SetupWizardPrebuilt \
+    TipsPrebuilt \
+    TurboPrebuilt \
+    Velvet \
+    WallpaperPickerGooglePrebuilt \
+    WellbeingPrebuilt
 
 ifeq ($(IS_PHONE),true)
 PRODUCT_PACKAGES += \
