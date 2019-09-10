@@ -47,7 +47,6 @@ PRODUCT_PACKAGES += \
     MarkupGoogle \
     Photos \
     PrebuiltDeskClockGoogle \
-    SoundAmplifierPrebuilt \
     SoundPickerPrebuilt \
     talkback \
     WebViewGoogle
@@ -65,7 +64,6 @@ PRODUCT_PACKAGES += \
     Phonesky \
     PixelSetupWizard \
     PrebuiltGmsCoreQt \
-    ScribePrebuilt \
     SetupWizardPrebuilt \
     TipsPrebuilt \
     TurboPrebuilt \
