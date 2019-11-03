@@ -45,6 +45,7 @@ PRODUCT_PACKAGES += \
     LatinIMEGooglePrebuilt \
     LocationHistoryPrebuilt \
     MarkupGoogle \
+    NgaResources \
     Photos \
     PrebuiltDeskClockGoogle \
     SoundPickerPrebuilt \
@@ -64,11 +65,12 @@ PRODUCT_PACKAGES += \
     Phonesky \
     PixelSetupWizard \
     PrebuiltGmsCoreQt \
+    RecorderPrebuilt \
     SetupWizardPrebuilt \
     TipsPrebuilt \
     TurboPrebuilt \
     Velvet \
-    WallpaperPickerGooglePrebuilt \
+    WallpaperPickerGoogleRelease \
     WellbeingPrebuilt
 
 ifeq ($(IS_PHONE),true)
