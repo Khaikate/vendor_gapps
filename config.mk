@@ -62,7 +62,6 @@ PRODUCT_PACKAGES += \
 # Product priv-app
 PRODUCT_PACKAGES += \
     AndroidMigratePrebuilt \
-    AndroidPlatformServices \
     ConfigUpdater \
     ConnMetrics \
     GoogleDialer \
