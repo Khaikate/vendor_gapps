@@ -35,6 +35,13 @@ PRODUCT_PACKAGES += \
     arcore
 endif
 
+# System priv-app
+PRODUCT_PACKAGES += \
+    GoogleDocumentsUIPrebuilt \
+    GooglePackageInstaller \
+    GooglePermissionControllerPrebuilt
+
+# Product app
 PRODUCT_PACKAGES += \
     CalculatorGooglePrebuilt \
     CalendarGooglePrebuilt \
@@ -52,7 +59,7 @@ PRODUCT_PACKAGES += \
     talkback \
     WebViewGoogle
 
-# priv-app
+# Product priv-app
 PRODUCT_PACKAGES += \
     AndroidMigratePrebuilt \
     AndroidPlatformServices \
