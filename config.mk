@@ -35,9 +35,15 @@ PRODUCT_PACKAGES += \
     arcore
 endif
 
+# System app
+PRODUCT_PACKAGES += \
+    GoogleExtShared \
+    GooglePrintRecommendationService
+
 # System priv-app
 PRODUCT_PACKAGES += \
     GoogleDocumentsUIPrebuilt \
+    GoogleExtServicesPrebuilt \
     GooglePackageInstaller \
     GooglePermissionControllerPrebuilt
 

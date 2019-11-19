@@ -1,5 +1,5 @@
-LOCAL_PATH := vendor/gapps
-LOCAL_PATH_PRODUCT := vendor/gapps/product
+LOCAL_PATH := vendor/gapps/system
+LOCAL_PATH_PRODUCT := $(LOCAL_PATH)/product
 
 PRODUCT_COPY_FILES += $(call find-copy-subdir-files,*,$(LOCAL_PATH_PRODUCT)/lib,$(TARGET_COPY_OUT_PRODUCT)/lib)
 ifeq ($(TARGET_GAPPS_ARCH),arm64)
@@ -8,6 +8,8 @@ endif
 PRODUCT_COPY_FILES += $(call find-copy-subdir-files,*,$(LOCAL_PATH_PRODUCT)/usr,$(TARGET_COPY_OUT_PRODUCT)/usr)
 
 PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/etc/permissions/GoogleExtServices_permissions.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/GoogleExtServices_permissions.xml \
+    $(LOCAL_PATH)/etc/permissions/GooglePermissionController_permissions.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/GooglePermissionController_permissions.xml \
     $(LOCAL_PATH)/etc/permissions/privapp-permissions-google.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-google.xml \
     $(LOCAL_PATH_PRODUCT)/etc/permissions/com.google.android.maps.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.google.android.maps.xml \
     $(LOCAL_PATH_PRODUCT)/etc/permissions/privapp-permissions-google-p.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-google-p.xml \
