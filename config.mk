@@ -58,7 +58,6 @@ PRODUCT_PACKAGES += \
     LatinIMEGooglePrebuilt \
     LocationHistoryPrebuilt \
     MarkupGoogle \
-    NgaResources \
     Photos \
     PrebuiltDeskClockGoogle \
     SoundPickerPrebuilt \
@@ -77,7 +76,6 @@ PRODUCT_PACKAGES += \
     Phonesky \
     PixelSetupWizard \
     PrebuiltGmsCoreQt \
-    RecorderPrebuilt \
     SetupWizardPrebuilt \
     TipsPrebuilt \
     TurboPrebuilt \
@@ -88,4 +86,11 @@ PRODUCT_PACKAGES += \
 ifeq ($(IS_PHONE),true)
 PRODUCT_PACKAGES += \
     GoogleDialer
+endif
+
+# Recorder
+ifneq ($(TARGET_SUPPORTS_GOOGLE_RECORDER), false)
+PRODUCT_PACKAGES += \
+    NgaResources \
+    RecorderPrebuilt
 endif
