@@ -1,4 +1,5 @@
 // Copyright (C) 2018 The PixelROM Project
+// Copyright (C) 2019 The PixelExperience Project
 //
 // Licensed under the Apache License, Version 2.0 (the "License");                                                           
 // you may not use this file except in compliance with the License.                                                          
@@ -30,7 +31,10 @@ cc_prebuilt_binary {
     name: "vendor.google.wifi_ext@1.0-service-vendor",
     init_rc: ["vendor.google.wifi_ext@1.0-service.rc"],
     srcs: ["vendor.google.wifi_ext@1.0-service-vendor"],
-    shared_libs: ["vendor.google.wifi_ext@1.0"],
+    shared_libs: [
+        "vendor.google.wifi_ext@1.0",
+        "libwifi-hal",
+    ],
     overrides: ["android.hardware.wifi@1.0-service"],
     owner: "google",
     vendor: true,

@@ -1,5 +1,6 @@
 #
 # Copyright (C) 2018-2019 The Pixel3ROM Project
+# Copyright (C) 2019 The PixelExperience Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -14,10 +15,12 @@
 # limitations under the License.
 #
 
-WIFI_EXT_PATH := vendor/google/interfaces/wifi-ext
+WIFI_EXT_PATH := vendor/gapps/interfaces/wifi_ext
 
 DEVICE_MANIFEST_FILE += $(WIFI_EXT_PATH)/manifest.xml
 
 BOARD_SEPOLICY_DIRS += \
     $(WIFI_EXT_PATH)/sepolicy/common \
     $(WIFI_EXT_PATH)/sepolicy/google
+
+$(call inherit-product, vendor/gapps/interfaces/wifi_ext/wifi-ext.mk)
