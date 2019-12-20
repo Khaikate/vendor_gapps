@@ -9,6 +9,7 @@ endif
 endif
 
 $(call inherit-product, vendor/gapps/common-blobs.mk)
+$(call inherit-product, vendor/gapps/interfaces/wifi_ext/BoardConfigGoogleWifiExt.mk)
 
 # Include package overlays
 PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/gapps/overlay

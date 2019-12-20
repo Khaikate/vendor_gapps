@@ -14,6 +14,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 #
+ifeq ($(TARGET_INCLUDE_WIFI_EXT),true)
 
 WIFI_EXT_PATH := vendor/gapps/interfaces/wifi_ext
 
@@ -24,3 +25,5 @@ BOARD_SEPOLICY_DIRS += \
     $(WIFI_EXT_PATH)/sepolicy/google
 
 $(call inherit-product, vendor/gapps/interfaces/wifi_ext/wifi-ext.mk)
+
+endif

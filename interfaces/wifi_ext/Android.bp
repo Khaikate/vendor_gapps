@@ -13,29 +13,49 @@
 // See the License for the specific language governing permissions and                                                       
 // limitations under the License.
 
+
 cc_prebuilt_library_shared {
-    defaults: ["hidl_defaults"],
-    name: "vendor.google.wifi_ext@1.0",
-    arch: {
-	arm64: {
-	    srcs: ["hidl/vendor.google.wifi_ext@1.0.so"],
-	}
-    },
-    owner: "google",
-    vendor: true,
+        name: "vendor.google.wifi_ext@1.0",
+        owner: "google",
+        strip: {
+                none: true,
+        },
+        target: {
+                android_arm64: {
+                        srcs: ["libs/vendor.google.wifi_ext@1.0.so"],
+                },
+        },
+        compile_multilib: "64",
+        prefer: true,
+        soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+        name: "libwifi-pex",
+        owner: "google",
+        strip: {
+                none: true,
+        },
+        target: {
+                android_arm64: {
+                        srcs: ["libs/libwifi-pex.so"],
+                },
+        },
+        compile_multilib: "64",
+        prefer: true,
+        soc_specific: true,
 }
 
 cc_prebuilt_binary {
-    relative_install_path: "hw",
-    defaults: ["hidl_defaults"],
-    name: "vendor.google.wifi_ext@1.0-service-vendor",
-    init_rc: ["vendor.google.wifi_ext@1.0-service.rc"],
-    srcs: ["vendor.google.wifi_ext@1.0-service-vendor"],
-    shared_libs: [
-        "vendor.google.wifi_ext@1.0",
-        "libwifi-hal",
-    ],
-    overrides: ["android.hardware.wifi@1.0-service"],
-    owner: "google",
-    vendor: true,
+        name: "vendor.google.wifi_ext@1.0-service-vendor",
+        owner: "google",
+        srcs: ["vendor.google.wifi_ext@1.0-service-vendor"],
+        init_rc: ["vendor.google.wifi_ext@1.0-service.rc"],
+        relative_install_path: "hw",
+        shared_libs: [
+                "vendor.google.wifi_ext@1.0",
+                "libwifi-pex",
+        ],
+        overrides: ["android.hardware.wifi@1.0-service"],
+        vendor: true,
 }
