@@ -72,6 +72,7 @@ PRODUCT_PACKAGES += \
     ConnMetrics \
     GoogleDialer \
     GoogleFeedback \
+    GoogleOneTimeInitializer \
     GooglePartnerSetup \
     GoogleServicesFramework \
     Phonesky \
