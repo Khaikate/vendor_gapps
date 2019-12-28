@@ -20,10 +20,6 @@ WIFI_EXT_PATH := vendor/gapps/interfaces/wifi_ext
 
 DEVICE_MANIFEST_FILE += $(WIFI_EXT_PATH)/manifest.xml
 
-BOARD_SEPOLICY_DIRS += \
-    $(WIFI_EXT_PATH)/sepolicy/common \
-    $(WIFI_EXT_PATH)/sepolicy/google
-
 $(call inherit-product, vendor/gapps/interfaces/wifi_ext/wifi-ext.mk)
 
 endif
