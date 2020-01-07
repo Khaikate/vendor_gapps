@@ -36,6 +36,10 @@ PRODUCT_PACKAGES += \
     arcore
 endif
 
+# PSU
+PRODUCT_PACKAGES += \
+    ModuleMetadataGooglePrebuilt
+
 # System app
 PRODUCT_PACKAGES += \
     GoogleExtShared \

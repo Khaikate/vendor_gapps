@@ -1,0 +1,43 @@
+prebuilt_apex {
+    name: "com.android.apex.cts.shim.v1_prebuilt",
+    filename: "com.android.apex.cts.shim.apex",
+    src: "apex/com.android.apex.cts.shim.apex",
+    owner: "google",
+    prefer: true,
+    installable: true,
+}
+
+prebuilt_apex {
+    name: "com.android.conscrypt",
+    src: "apex/com.google.android.conscrypt.apex",
+    owner: "google",
+    prefer: true,
+}
+
+prebuilt_apex {
+    name: "com.android.media",
+    src: "apex/com.google.android.media.apex",
+    owner: "google",
+    prefer: true,
+}
+
+prebuilt_apex {
+    name: "com.android.media.swcodec",
+    src: "apex/com.google.android.media.swcodec.apex",
+    owner: "google",
+    prefer: true,
+}
+
+prebuilt_apex {
+    name: "com.android.resolv",
+    src: "apex/com.google.android.resolv.apex",
+    owner: "google",
+    prefer: true,
+}
+
+prebuilt_apex {
+    name: "com.android.tzdata",
+    src: "apex/com.google.android.tzdata.apex",
+    owner: "google",
+    prefer: true,
+}

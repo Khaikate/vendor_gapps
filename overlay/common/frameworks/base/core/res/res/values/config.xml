@@ -41,6 +41,8 @@
     <bool name="config_enableAutoPowerModes">true</bool>
     <bool name="config_showGesturalNavigationHints">true</bool>
 
+    <string name="config_defaultModuleMetadataProvider" translatable="false">com.google.android.modulemetadata</string>
+
     <string-array name="config_batteryPackageTypeService">
         <item>com.google.android.gms</item>
         <item>com.google.android.apps.gcs</item>
