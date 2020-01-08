@@ -36,9 +36,11 @@ PRODUCT_PACKAGES += \
     arcore
 endif
 
+ifeq ($(TARGET_FLATTEN_APEX),false)
 # PSU
 PRODUCT_PACKAGES += \
     ModuleMetadataGooglePrebuilt
+endif
 
 # System app
 PRODUCT_PACKAGES += \
