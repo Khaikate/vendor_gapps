@@ -60,7 +60,6 @@ PRODUCT_PACKAGES += \
     MarkupGoogle \
     Photos \
     PrebuiltDeskClockGoogle \
-    SoundAmplifierPrebuilt \
     SoundPickerPrebuilt \
     talkback \
     WebViewGoogle
