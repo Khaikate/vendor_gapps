@@ -42,7 +42,6 @@ PRODUCT_PACKAGES += \
 
 # System priv-app
 PRODUCT_PACKAGES += \
-    GoogleDocumentsUIPrebuilt \
     GoogleExtServicesPrebuilt \
     GooglePackageInstaller \
     GooglePermissionControllerPrebuilt

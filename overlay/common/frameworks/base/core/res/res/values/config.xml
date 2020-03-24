@@ -79,7 +79,7 @@
         <item>com.google.android.gms</item>
         <item>com.google.android.contacts</item>
         <item>com.google.android.apps.wellbeing</item>
-        <item>com.google.android.documentsui</item>
+        <item>com.android.documentsui</item>
     </string-array>
     <string-array name="config_allowedSecureInstantAppSettings">
         <item>advertising_id</item>
@@ -112,7 +112,7 @@
         <item>com.google.android.setupwizard</item>
         <item>com.google.android.settings.intelligence</item>
         <item>com.android.settings.intelligence</item>
-        <item>com.google.android.documentsui</item>
+        <item>com.android.documentsui</item>
     </string-array>
     <string-array name="vendor_required_apps_managed_user">
         <item>com.android.vending</item>
@@ -125,7 +125,7 @@
         <item>com.android.launcher</item>
         <item>com.google.android.dialer</item>
         <item>com.google.android.apps.messaging</item>
-        <item>com.google.android.documentsui</item>
+        <item>com.android.documentsui</item>
     </string-array>
 
 </resources>
