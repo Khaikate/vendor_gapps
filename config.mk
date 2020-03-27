@@ -69,7 +69,6 @@ PRODUCT_PACKAGES += \
     CarrierServices \
     ConfigUpdater \
     ConnMetrics \
-    GoogleDialer \
     GoogleFeedback \
     GoogleOneTimeInitializer \
     GooglePartnerSetup \
