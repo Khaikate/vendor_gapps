@@ -42,9 +42,7 @@ PRODUCT_PACKAGES += \
 
 # System priv-app
 PRODUCT_PACKAGES += \
-    GoogleExtServicesPrebuilt \
-    GooglePackageInstaller \
-    GooglePermissionControllerPrebuilt
+    GoogleExtServicesPrebuilt
 
 # Product app
 PRODUCT_PACKAGES += \
