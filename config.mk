@@ -10,11 +10,6 @@ endif
 
 $(call inherit-product, vendor/gapps/common-blobs.mk)
 
-# Include package overlays
-PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/gapps/overlay
-DEVICE_PACKAGE_OVERLAYS += \
-    vendor/gapps/overlay/common/
-
 # framework
 PRODUCT_PACKAGES += \
     com.google.android.maps
