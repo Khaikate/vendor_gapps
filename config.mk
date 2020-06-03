@@ -82,7 +82,7 @@ PRODUCT_PACKAGES += \
 endif
 
 # Recorder
-ifneq ($(TARGET_SUPPORTS_GOOGLE_RECORDER), false)
+ifeq ($(TARGET_SUPPORTS_GOOGLE_RECORDER), true)
 PRODUCT_PACKAGES += \
     NgaResources \
     RecorderPrebuilt
