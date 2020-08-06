@@ -84,6 +84,5 @@ endif
 # Recorder
 ifeq ($(TARGET_SUPPORTS_GOOGLE_RECORDER), true)
 PRODUCT_PACKAGES += \
-    NgaResources \
     RecorderPrebuilt
 endif
