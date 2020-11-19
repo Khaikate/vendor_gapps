@@ -18,8 +18,6 @@
 
 LOCAL_PATH := $(call my-dir)
 
-GOOGLE_CAMERA_PATH := $(LOCAL_PATH)
-
 ifneq ($(filter walleye taimen blueline crosshatch bonito sargo flame coral sunfish bramble redfin, $(TARGET_DEVICE)),)
 
 include $(CLEAR_VARS)
@@ -28,15 +26,9 @@ LOCAL_MODULE_TAGS := optional
 LOCAL_SRC_FILES := GoogleCamera.apk
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_PRODUCT_MODULE := true
-LOCAL_OVERRIDES_PACKAGES := Camera2
+LOCAL_OVERRIDES_PACKAGES := Camera2 Snap
 LOCAL_MODULE_CLASS := APPS
 LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
 include $(BUILD_PREBUILT)
-
-else
-
-include $(GOOGLE_CAMERA_PATH)/custom/xiaomi/sdm845/Android.mk
-include $(GOOGLE_CAMERA_PATH)/custom/xiaomi/sm6150/Android.mk
-include $(GOOGLE_CAMERA_PATH)/custom/oneplus/sdm845/Android.mk
 
 endif
