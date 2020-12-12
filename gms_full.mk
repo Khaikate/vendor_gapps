@@ -70,6 +70,7 @@ PRODUCT_PACKAGES += \
     CarrierSettings \
     CarrierWifi \
     ConfigUpdater \
+    DCMO \
     ConnMO \
     ConnMetrics \
     DMService \
