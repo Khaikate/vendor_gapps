@@ -46,23 +46,18 @@ PRODUCT_PACKAGES += \
     Chrome-Stub \
     DevicePolicyPrebuilt \
     DiagnosticsToolPrebuilt \
-    Drive \
     GoogleCamera \
     GoogleContacts \
     GoogleContactsSyncAdapter \
     GoogleTTS \
     LatinIMEGooglePrebuilt \
     LocationHistoryPrebuilt \
-    Maps \
     MarkupGoogle \
-    NgaResources \
     Ornament \
     Photos \
     PixelThemesStub \
-    PlayAutoInstallConfig \
     PrebuiltBugle \
     PrebuiltDeskClockGoogle \
-    PrebuiltGmail \
     PrebuiltGoogleTelemetryTvp \
     SoundAmplifierPrebuilt \
     SoundPickerPrebuilt \
@@ -72,8 +67,6 @@ PRODUCT_PACKAGES += \
     VZWAPNLib \
     WebViewGoogle \
     WebViewGoogle-Stub \
-    YouTube \
-    YouTubeMusicPrebuilt \
     talkback
 
 # product/priv-app
@@ -84,7 +77,6 @@ PRODUCT_PACKAGES += \
     AppDirectedSMSService \
     CarrierLocation \
     CarrierServices \
-    CarrierSettings \
     CarrierWifi \
     ConfigUpdater \
     DCMO \
@@ -92,7 +84,6 @@ PRODUCT_PACKAGES += \
     ConnMetrics \
     DMService \
     FilesPrebuilt \
-    GCS \
     GoogleDialer \
     GoogleOneTimeInitializer \
     MaestroPrebuilt \
