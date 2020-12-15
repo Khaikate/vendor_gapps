@@ -17,4 +17,4 @@
 #
 
 PRODUCT_COPY_FILES += \
-    vendor/gms/system/blobs/etc/permissions/privapp-permissions-google.xml:system/etc/permissions/privapp-permissions-google.xml
+    vendor/gapps/system/blobs/etc/permissions/privapp-permissions-google.xml:system/etc/permissions/privapp-permissions-google.xml
