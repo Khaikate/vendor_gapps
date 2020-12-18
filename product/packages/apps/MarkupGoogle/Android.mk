@@ -25,6 +25,15 @@ LOCAL_SRC_FILES := MarkupGoogle.apk
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_PRODUCT_MODULE := true
 LOCAL_MODULE_CLASS := APPS
+LOCAL_REQUIRED_MODULES := libsketchology_native
 LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
 include $(BUILD_PREBUILT)
 
+LIBSKETCHOLOGY_SYMLINK := $(TARGET_OUT_PRODUCT)/app/MarkupGoogle/lib/arm64/libsketchology_native.so
+$(LIBSKETCHOLOGY_SYMLINK): $(LOCAL_INSTALLED_MODULE)
+	@echo "libgdx link: $@"
+	@mkdir -p $(dir $@)
+	@rm -rf $@
+	$(hide) ln -sf /product/lib64/libsketchology_native.so $@
+
+ALL_DEFAULT_INSTALLED_MODULES += $(LIBSKETCHOLOGY_SYMLINK)

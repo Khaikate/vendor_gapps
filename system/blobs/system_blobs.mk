@@ -16,5 +16,6 @@
 #
 #
 
-PRODUCT_COPY_FILES += \
-    vendor/gms/system/blobs/etc/permissions/privapp-permissions-google.xml:system/etc/permissions/privapp-permissions-google.xml
+# App Permissions
+PRODUCT_PACKAGES += \
+    privapp-permissions-google

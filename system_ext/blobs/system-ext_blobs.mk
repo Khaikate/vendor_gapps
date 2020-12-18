@@ -16,6 +16,7 @@
 #
 #
 
-PRODUCT_COPY_FILES += \
-    vendor/gms/system_ext/blobs/etc/permissions/com.verizon.llkagent.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.verizon.llkagent.xml \
-    vendor/gms/system_ext/blobs/etc/permissions/privapp-permissions-google-se.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-google-se.xml
+# App Permissions
+PRODUCT_PACKAGES += \
+    com.verizon.llkagent \
+    privapp-permissions-google-se
