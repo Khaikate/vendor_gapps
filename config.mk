@@ -119,8 +119,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     DocumentsUIGoogle \
     GooglePackageInstaller \
-    NetworkPermissionConfigGoogle \
-    NetworkStackGoogle \
     TagGoogle
 
 # system_ext/app
