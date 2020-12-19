@@ -18,6 +18,8 @@
 
 LOCAL_PATH := $(call my-dir)
 
+ifneq ($(filter blueline crosshatch bonito sargo flame coral sunfish bramble redfin, $(TARGET_DEVICE)),)
+
 include $(CLEAR_VARS)
 LOCAL_MODULE := RilConfigService
 LOCAL_MODULE_TAGS := optional
@@ -28,3 +30,5 @@ LOCAL_SYSTEM_EXT_MODULE := true
 LOCAL_PRIVILEGED_MODULE := true
 LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
 include $(BUILD_PREBUILT)
+
+endif
