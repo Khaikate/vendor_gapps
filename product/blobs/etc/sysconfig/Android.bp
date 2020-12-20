@@ -23,6 +23,14 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "google_build",
+    product_specific: true,
+    sub_dir: "sysconfig",
+    src: "google_build.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
     name: "google-hiddenapi-package-whitelist",
     product_specific: true,
     sub_dir: "sysconfig",
@@ -67,14 +75,6 @@ prebuilt_etc {
     product_specific: true,
     sub_dir: "sysconfig",
     src: "nga.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
-    name: "pixel_2018_exclusive",
-    product_specific: true,
-    sub_dir: "sysconfig",
-    src: "pixel_2018_exclusive.xml",
     filename_from_src: true,
 }
 

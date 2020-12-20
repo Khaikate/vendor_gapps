@@ -46,14 +46,12 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     allowlist_com.android.omadm.service \
     google_build \
-    google_vr_build \
     google-hiddenapi-package-whitelist \
     google-rollback-package-whitelist \
     google-staged-installer-whitelist \
     google \
     nexus \
     nga \
-    pixel_2018_exclusive \
     pixel_experience_2017 \
     pixel_experience_2018 \
     pixel_experience_2019_midyear \

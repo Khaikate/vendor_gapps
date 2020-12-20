@@ -44,6 +44,18 @@ LOCAL_NO_STANDARD_LIBRARIES := true
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
+LOCAL_MODULE := PrebuiltGmsCoreRvc_CronetDynamite
+LOCAL_MODULE_TAGS := optional
+LOCAL_SRC_FILES := app_chimera/m/$(LOCAL_MODULE).apk
+LOCAL_CERTIFICATE := PRESIGNED
+LOCAL_MODULE_CLASS := APPS
+LOCAL_PRODUCT_MODULE := true
+LOCAL_PRIVILEGED_MODULE := true
+LOCAL_MODULE_RELATIVE_PATH := PrebuiltGmsCore/app_chimera/m
+LOCAL_NO_STANDARD_LIBRARIES := true
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
 LOCAL_MODULE := PrebuiltGmsCoreRvc_DynamiteLoader
 LOCAL_MODULE_TAGS := optional
 LOCAL_SRC_FILES := app_chimera/m/$(LOCAL_MODULE).apk

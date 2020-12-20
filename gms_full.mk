@@ -125,6 +125,7 @@ PRODUCT_PACKAGES += \
 # system_ext/priv-app
 PRODUCT_PACKAGES += \
     CarrierSetup \
+    CbrsNetworkMonitor \
     GoogleFeedback \
     GoogleOneTimeInitializer \
     GoogleServicesFramework \
@@ -140,6 +141,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     PrebuiltGmsCoreRvc \
     PrebuiltGmsCoreRvc_AdsDynamite \
+    PrebuiltGmsCoreRvc_CronetDynamite \
     PrebuiltGmsCoreRvc_DynamiteLoader \
     PrebuiltGmsCoreRvc_DynamiteModulesA \
     PrebuiltGmsCoreRvc_DynamiteModulesC \
