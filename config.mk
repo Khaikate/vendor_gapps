@@ -136,7 +136,6 @@ PRODUCT_PACKAGES += \
     PixelSetupWizard \
     RilConfigService \
     StorageManagerGoogle \
-    TurboAdapter \
     WallpaperPickerGoogleRelease
 
 # PrebuiltGmsCore
