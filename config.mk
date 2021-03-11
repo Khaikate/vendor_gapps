@@ -111,7 +111,6 @@ PRODUCT_PACKAGES += \
 
 # system/app
 PRODUCT_PACKAGES += \
-    CaptivePortalLoginGoogle \
     GoogleExtShared \
     GooglePrintRecommendationService
 
