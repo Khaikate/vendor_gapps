@@ -18,7 +18,7 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifneq ($(filter sailfish marlin walleye taimen blueline crosshatch bonito sargo flame coral sunfish bramble redfin, $(TARGET_DEVICE)),)
+ifneq ($(filter walleye taimen blueline crosshatch bonito sargo flame coral sunfish bramble redfin, $(TARGET_DEVICE)),)
 
 include $(CLEAR_VARS)
 LOCAL_MODULE := GoogleCamera
