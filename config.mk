@@ -71,6 +71,7 @@ PRODUCT_PACKAGES += \
 
 # product/priv-app
 PRODUCT_PACKAGES += \
+    AmbientSensePrebuilt \
     AndroidAutoStubPrebuilt \
     AndroidMigratePrebuilt \
     AppDirectedSMSService \
