@@ -15,6 +15,14 @@
 //
 
 prebuilt_etc {
+    name: "com.android.omadm.radioconfig",
+    system_ext_specific: true,
+    sub_dir: "permissions",
+    src: "com.android.omadm.radioconfig.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
     name: "com.verizon.llkagent",
     system_ext_specific: true,
     sub_dir: "permissions",

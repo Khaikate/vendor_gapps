@@ -79,6 +79,14 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "com.google.android.odad",
+    product_specific: true,
+    sub_dir: "permissions",
+    src: "com.google.android.odad.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
     name: "com.google.omadm.trigger",
     product_specific: true,
     sub_dir: "permissions",
@@ -107,14 +115,6 @@ prebuilt_etc {
     product_specific: true,
     sub_dir: "permissions",
     src: "features-verizon.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
-    name: "obdm_permissions",
-    product_specific: true,
-    sub_dir: "permissions",
-    src: "obdm_permissions.xml",
     filename_from_src: true,
 }
 

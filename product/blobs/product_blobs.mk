@@ -22,6 +22,7 @@ PRODUCT_PACKAGES += \
 
 # App Permissions
 PRODUCT_PACKAGES += \
+    com.android.imsserviceentitlement \
     com.android.omadm.service \
     com.android.sdm.plugins.connmo \
     com.android.sdm.plugins.dcmo \
@@ -29,11 +30,11 @@ PRODUCT_PACKAGES += \
     com.android.sdm.plugins.sprintdm \
     com.android.sdm.plugins.usccdm \
     com.customermobile.preload.vzw \
+    com.google.android.odad \
     com.google.omadm.trigger \
     com.verizon.apn \
     com.verizon.services \
     com.verizon.services \
-    obdm_permissions \
     privapp-permissions-google-p \
     split-permissions-google \
     vzw_mvs_permissions
@@ -47,7 +48,6 @@ PRODUCT_PACKAGES += \
     allowlist_com.android.omadm.service \
     google_build \
     google-hiddenapi-package-whitelist \
-    google-rollback-package-whitelist \
     google-staged-installer-whitelist \
     google \
     nexus \
@@ -59,3 +59,7 @@ PRODUCT_PACKAGES += \
     pixel_experience_2020_midyear \
     pixel_experience_2020 \
     preinstalled-packages-product-pixel-2017-and-newer
+
+# GDialer Support
+PRODUCT_PACKAGES += \
+    com.google.android.dialer.support

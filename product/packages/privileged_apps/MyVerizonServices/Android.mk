@@ -27,6 +27,7 @@ LOCAL_MODULE_CLASS := APPS
 LOCAL_PRODUCT_MODULE := true
 LOCAL_PRIVILEGED_MODULE := true
 LOCAL_REQUIRED_MODULES := libakuaf libmotricity
+LOCAL_OPTIONAL_USES_LIBRARIES := org.apache.http.legacy com.vzw.apnlib com.verizon.net verizon.net.sip com.verizon.provider com.qualcomm.qti.remoteSimlock.uimremotesimlocklibrary com.qualcomm.qti.remoteSimlock.manager.remotesimlockmanagerlibrary com.verizon.remoteSimlock.manager.remotesimlockmanagerlibrary com.verizon.remoteSimlock.remotesimlockservicelibrary
 LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
 include $(BUILD_PREBUILT)
 

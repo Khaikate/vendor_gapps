@@ -36,7 +36,6 @@ PRODUCT_PACKAGES += \
     MarkupGoogle \
     MicropaperPrebuilt \
     NgaResources \
-    Ornament \
     Photos \
     PixelThemesStub \
     PixelWallpapers2020 \
@@ -69,23 +68,29 @@ PRODUCT_PACKAGES += \
     CarrierServices \
     CarrierSettings \
     CarrierWifi \
+    CbrsNetworkMonitor \
     ConfigUpdater \
     DCMO \
     ConnMO \
     ConnMetrics \
+    DeviceIntelligenceNetworkPrebuilt \
     DMService \
     FilesPrebuilt \
     GCS \
     GoogleDialer \
     GoogleOneTimeInitializer \
+    GoogleRestorePrebuilt \
+    HelpRtcPrebuilt \
+    ImsServiceEntitlement \
     MaestroPrebuilt \
     DevicePersonalizationPrebuiltPixel2020 \
     MyVerizonServices \
-    NovaBugreportWrapper \
-    OBDM_Permissions \
+    OemDmTrigger \
+    OdadPrebuilt \
     PartnerSetupPrebuilt \
     Phonesky \
     PixelLiveWallpaperPrebuilt \
+    PrebuiltBugle \
     RecorderPrebuilt \
     SCONE \
     SafetyHubPrebuilt \
@@ -101,8 +106,7 @@ PRODUCT_PACKAGES += \
     Velvet \
     VzwOmaTrigger \
     WellbeingPrebuilt \
-    WfcActivation \
-    obdm_stub
+    WfcActivation
 
 # system/app
 PRODUCT_PACKAGES += \
@@ -125,29 +129,30 @@ PRODUCT_PACKAGES += \
 # system_ext/priv-app
 PRODUCT_PACKAGES += \
     CarrierSetup \
-    CbrsNetworkMonitor \
     GoogleFeedback \
-    GoogleOneTimeInitializer \
     GoogleServicesFramework \
     grilservice \
     NexusLauncherRelease \
+    OBDM_Permissions \
+    obdm_stub \
     PixelSetupWizard \
     RilConfigService \
     StorageManagerGoogle \
     TurboAdapter \
-    WallpaperPickerGoogleRelease
+    WallpaperPickerGoogleRelease \
+    YadaYada
 
 # PrebuiltGmsCore
 PRODUCT_PACKAGES += \
-    PrebuiltGmsCoreRvc \
-    PrebuiltGmsCoreRvc_AdsDynamite \
-    PrebuiltGmsCoreRvc_CronetDynamite \
-    PrebuiltGmsCoreRvc_DynamiteLoader \
-    PrebuiltGmsCoreRvc_DynamiteModulesA \
-    PrebuiltGmsCoreRvc_DynamiteModulesC \
-    PrebuiltGmsCoreRvc_GoogleCertificates \
-    PrebuiltGmsCoreRvc_MapsDynamite \
-    PrebuiltGmsCoreRvc_MeasurementDynamite \
+    PrebuiltGmsCoreSc \
+    PrebuiltGmsCoreSc_AdsDynamite \
+    PrebuiltGmsCoreSc_CronetDynamite \
+    PrebuiltGmsCoreSc_DynamiteLoader \
+    PrebuiltGmsCoreSc_DynamiteModulesA \
+    PrebuiltGmsCoreSc_DynamiteModulesC \
+    PrebuiltGmsCoreSc_GoogleCertificates \
+    PrebuiltGmsCoreSc_MapsDynamite \
+    PrebuiltGmsCoreSc_MeasurementDynamite \
     AndroidPlatformServices
 
 PRODUCT_PACKAGES += \

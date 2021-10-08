@@ -16,7 +16,12 @@
 #
 #
 
+# RIL radio config
+PRODUCT_PACKAGES += \
+    com.android.omadm.radioconfig
+
 # App Permissions
 PRODUCT_PACKAGES += \
+    com.android.omadm.radioconfig \
     com.verizon.llkagent \
     privapp-permissions-google-se
