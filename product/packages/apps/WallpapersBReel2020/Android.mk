@@ -29,12 +29,3 @@ LOCAL_REQUIRED_MODULES := libgdx
 LOCAL_OPTIONAL_USES_LIBRARIES := org.apache.http.legacy
 LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
 include $(BUILD_PREBUILT)
-
-LIBGDX_SYMLINK := $(TARGET_OUT_PRODUCT)/app/WallpapersBReel2020/lib/arm64/libgdx.so
-$(LIBGDX_SYMLINK): $(LOCAL_INSTALLED_MODULE)
-	@echo "libgdx link: $@"
-	@mkdir -p $(dir $@)
-	@rm -rf $@
-	$(hide) ln -sf /product/lib64/libgdx.so $@
-
-ALL_DEFAULT_INSTALLED_MODULES += $(LIBGDX_SYMLINK)
