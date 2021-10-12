@@ -94,7 +94,6 @@ PRODUCT_PACKAGES += \
     MaestroPrebuilt \
     DevicePersonalizationPrebuiltPixel2020 \
     MyVerizonServices \
-    OemDmTrigger \
     OdadPrebuilt \
     PartnerSetupPrebuilt \
     Phonesky \
