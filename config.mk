@@ -142,8 +142,7 @@ PRODUCT_PACKAGES += \
     RilConfigService \
     StorageManagerGoogle \
     TurboAdapter \
-    WallpaperPickerGoogleRelease \
-    YadaYada
+    WallpaperPickerGoogleRelease
 
 # PrebuiltGmsCore
 PRODUCT_PACKAGES += \
