@@ -16,6 +16,27 @@
 #
 #
 
+# Recorder
+ifeq ($(TARGET_SUPPORTS_GOOGLE_RECORDER), true)
+PRODUCT_PACKAGES += \
+    RecorderPrebuilt
+endif
+
+# arcore
+ifeq ($(TARGET_INCLUDE_STOCK_ARCORE),true)
+PRODUCT_PACKAGES += \
+    arcore
+endif
+
+# Live Wallpapers
+ifeq ($(TARGET_INCLUDE_LIVE_WALLPAPERS),true)
+PRODUCT_PACKAGES += \
+    MicropaperPrebuilt \
+    WallpapersBReel2020 \
+    PixelLiveWallpaperPrebuilt \
+    PixelWallpapers2020
+endif
+
 # product/app
 PRODUCT_PACKAGES += \
     CalculatorGooglePrebuilt \
@@ -32,10 +53,8 @@ PRODUCT_PACKAGES += \
     LatinIMEGooglePrebuilt \
     LocationHistoryPrebuilt \
     MarkupGoogle \
-    MicropaperPrebuilt \
     Photos \
     PixelThemesStub \
-    PixelWallpapers2020 \
     PrebuiltBugle \
     PrebuiltDeskClockGoogle \
     PrebuiltGoogleTelemetryTvp \
@@ -45,10 +64,8 @@ PRODUCT_PACKAGES += \
     TrichromeLibrary-Stub \
     Tycho \
     VZWAPNLib \
-    WallpapersBReel2020 \
     WebViewGoogle \
     WebViewGoogle-Stub \
-    arcore \
     talkback
 
 # product/priv-app
@@ -81,9 +98,7 @@ PRODUCT_PACKAGES += \
     OdadPrebuilt \
     PartnerSetupPrebuilt \
     Phonesky \
-    PixelLiveWallpaperPrebuilt \
     PrebuiltBugle \
-    RecorderPrebuilt \
     SCONE \
     SafetyHubPrebuilt \
     ScribePrebuilt \
