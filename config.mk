@@ -59,7 +59,6 @@ PRODUCT_PACKAGES += \
     AppDirectedSMSService \
     CarrierLocation \
     CarrierServices \
-    CarrierSettings \
     CarrierWifi \
     CbrsNetworkMonitor \
     ConfigUpdater \
