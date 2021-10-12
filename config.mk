@@ -25,24 +25,19 @@ PRODUCT_PACKAGES += \
     Chrome-Stub \
     DevicePolicyPrebuilt \
     DiagnosticsToolPrebuilt \
-    Drive \
     GoogleCamera \
     GoogleContacts \
     GoogleContactsSyncAdapter \
     GoogleTTS \
     LatinIMEGooglePrebuilt \
     LocationHistoryPrebuilt \
-    Maps \
     MarkupGoogle \
     MicropaperPrebuilt \
-    NgaResources \
     Photos \
     PixelThemesStub \
     PixelWallpapers2020 \
-    PlayAutoInstallConfig \
     PrebuiltBugle \
     PrebuiltDeskClockGoogle \
-    PrebuiltGmail \
     PrebuiltGoogleTelemetryTvp \
     SoundAmplifierPrebuilt \
     SoundPickerPrebuilt \
@@ -53,8 +48,6 @@ PRODUCT_PACKAGES += \
     WallpapersBReel2020 \
     WebViewGoogle \
     WebViewGoogle-Stub \
-    YouTube \
-    YouTubeMusicPrebuilt \
     arcore \
     talkback
 
