@@ -71,6 +71,14 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "pixel_2016_exclusive",
+    product_specific: true,
+    sub_dir: "sysconfig",
+    src: "pixel_2016_exclusive.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
     name: "pixel_experience_2017",
     product_specific: true,
     sub_dir: "sysconfig",
