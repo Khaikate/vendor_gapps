@@ -110,7 +110,6 @@ PRODUCT_PACKAGES += \
 
 # system/app
 PRODUCT_PACKAGES += \
-    CaptivePortalLoginGoogle \
     GoogleExtShared \
     GooglePrintRecommendationService
 
@@ -118,8 +117,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     DocumentsUIGoogle \
     GooglePackageInstaller \
-    NetworkPermissionConfigGoogle \
-    NetworkStackGoogle \
     TagGoogle
 
 # system_ext/app
