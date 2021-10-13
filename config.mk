@@ -37,6 +37,12 @@ PRODUCT_PACKAGES += \
     PixelWallpapers2020
 endif
 
+# NGA
+ifeq ($(TARGET_SUPPORTS_NEXT_GEN_ASSISTANT), true)
+PRODUCT_PACKAGES += \
+    NgaResources
+endif
+
 # product/app
 PRODUCT_PACKAGES += \
     CalculatorGooglePrebuilt \
