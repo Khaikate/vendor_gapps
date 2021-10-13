@@ -18,4 +18,5 @@
 
 # App Permissions
 PRODUCT_PACKAGES += \
-    privapp-permissions-google
+    privapp-permissions-google \
+    game-overlay

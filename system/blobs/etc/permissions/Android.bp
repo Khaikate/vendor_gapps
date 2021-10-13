@@ -20,3 +20,10 @@ prebuilt_etc {
     src: "privapp-permissions-google.xml",
     filename_from_src: true,
 }
+
+prebuilt_etc {
+    name: "game-overlay",
+    sub_dir: "permissions",
+    src: "game-overlay.xml",
+    filename_from_src: true,
+}
