@@ -40,7 +40,8 @@ endif
 # NGA
 ifeq ($(TARGET_SUPPORTS_NEXT_GEN_ASSISTANT), true)
 PRODUCT_PACKAGES += \
-    NgaResources
+    NgaResources \
+    nga
 endif
 
 # product/app
