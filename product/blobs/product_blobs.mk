@@ -52,7 +52,6 @@ PRODUCT_PACKAGES += \
     google \
     nexus \
     nga \
-    pixel_2016_exclusive \
     pixel_experience_2017 \
     pixel_experience_2018 \
     pixel_experience_2019_midyear \
