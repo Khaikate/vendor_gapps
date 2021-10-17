@@ -127,6 +127,14 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "columbus_gesture",
+    product_specific: true,
+    sub_dir: "sysconfig",
+    src: "columbus_gesture.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
     name: "preinstalled-packages-product-pixel-2017-and-newer",
     product_specific: true,
     sub_dir: "sysconfig",

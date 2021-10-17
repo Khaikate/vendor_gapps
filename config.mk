@@ -37,6 +37,12 @@ PRODUCT_PACKAGES += \
     PixelWallpapers2020
 endif
 
+# Quick Tap
+ifeq ($(TARGET_SUPPORTS_QUICK_TAP),true)
+PRODUCT_PACKAGES += \
+    columbus_gesture
+endif
+
 # product/app
 PRODUCT_PACKAGES += \
     CalculatorGooglePrebuilt \
