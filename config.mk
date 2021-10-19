@@ -80,6 +80,7 @@ PRODUCT_PACKAGES += \
     AndroidAutoStubPrebuilt \
     AndroidMigratePrebuilt \
     AppDirectedSMSService \
+    BetterBug \
     CarrierLocation \
     CarrierServices \
     CarrierWifi \
