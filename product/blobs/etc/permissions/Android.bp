@@ -133,11 +133,3 @@ prebuilt_etc {
     src: "split-permissions-google.xml",
     filename_from_src: true,
 }
-
-prebuilt_etc {
-    name: "vzw_mvs_permissions",
-    product_specific: true,
-    sub_dir: "permissions",
-    src: "vzw_mvs_permissions.xml",
-    filename_from_src: true,
-}

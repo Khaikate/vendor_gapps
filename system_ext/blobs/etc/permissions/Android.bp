@@ -31,9 +31,25 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "obdm_permissions",
+    system_ext_specific: true,
+    sub_dir: "permissions",
+    src: "obdm_permissions.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
     name: "privapp-permissions-google-se",
     system_ext_specific: true,
     sub_dir: "permissions",
     src: "privapp-permissions-google-se.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "vzw_mvs_permissions",
+    system_ext_specific: true,
+    sub_dir: "permissions",
+    src: "vzw_mvs_permissions.xml",
     filename_from_src: true,
 }

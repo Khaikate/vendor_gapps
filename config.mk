@@ -78,7 +78,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     AmbientSensePrebuilt \
     AndroidAutoStubPrebuilt \
-    AndroidMigratePrebuilt \
     AppDirectedSMSService \
     BetterBug \
     CarrierLocation \
@@ -88,7 +87,6 @@ PRODUCT_PACKAGES += \
     ConfigUpdater \
     DCMO \
     ConnMO \
-    ConnMetrics \
     DeviceIntelligenceNetworkPrebuilt \
     DMService \
     FilesPrebuilt \
@@ -108,6 +106,7 @@ PRODUCT_PACKAGES += \
     SCONE \
     SafetyHubPrebuilt \
     ScribePrebuilt \
+    SecurityHubPrebuilt \
     SettingsIntelligenceGooglePrebuilt \
     SetupWizardPrebuilt \
     Showcase \
@@ -135,6 +134,7 @@ PRODUCT_PACKAGES += \
 
 # system_ext/app
 PRODUCT_PACKAGES += \
+    EmergencyInfoGoogleNoUi \
     Flipendo
 
 # system_ext/priv-app
@@ -148,6 +148,7 @@ PRODUCT_PACKAGES += \
     obdm_stub \
     PixelSetupWizard \
     RilConfigService \
+    QuickAccessWallet \
     StorageManagerGoogle \
     TurboAdapter \
     WallpaperPickerGoogleRelease

@@ -24,4 +24,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     com.android.omadm.radioconfig \
     com.verizon.llkagent \
-    privapp-permissions-google-se
+    obdm_permissions \
+    privapp-permissions-google-se \
+    vzw_mvs_permissions
