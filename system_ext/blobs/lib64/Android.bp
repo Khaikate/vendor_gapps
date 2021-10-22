@@ -26,5 +26,5 @@ cc_prebuilt_library_shared {
 		},
 	},
     check_elf_files: false,
-	product_specific: true,
+	system_ext_specific: true,
 }

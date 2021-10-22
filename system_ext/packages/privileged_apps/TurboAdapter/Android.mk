@@ -18,26 +18,14 @@
 
 LOCAL_PATH := $(call my-dir)
 
+include $(CLEAR_VARS)
+LOCAL_MODULE := TurboAdapter
+LOCAL_MODULE_TAGS := optional
 ifneq ($(filter blueline crosshatch bonito sargo flame coral sunfish bramble redfin, $(TARGET_DEVICE)),)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := TurboAdapter
-LOCAL_MODULE_TAGS := optional
 LOCAL_SRC_FILES := TurboAdapter.apk
-LOCAL_CERTIFICATE := platform
-LOCAL_MODULE_CLASS := APPS
-LOCAL_SYSTEM_EXT_MODULE := true
-LOCAL_PRIVILEGED_MODULE := true
-LOCAL_REQUIRED_MODULES := libpowerstatshaldataprovider
-LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
-include $(BUILD_PREBUILT)
-
 else
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := TurboAdapter
-LOCAL_MODULE_TAGS := optional
 LOCAL_SRC_FILES := TurboAdapter_NoBatt.apk
+endif
 LOCAL_CERTIFICATE := platform
 LOCAL_MODULE_CLASS := APPS
 LOCAL_SYSTEM_EXT_MODULE := true
@@ -45,8 +33,6 @@ LOCAL_PRIVILEGED_MODULE := true
 LOCAL_REQUIRED_MODULES := libpowerstatshaldataprovider
 LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
 include $(BUILD_PREBUILT)
-
-endif
 
 LIBPOWERSTATS_SYMLINK := $(TARGET_OUT_SYSTEM_EXT)/priv-app/TurboAdapter/lib/arm64/libpowerstatshaldataprovider.so
 $(LIBPOWERSTATS): $(LOCAL_INSTALLED_MODULE)
