@@ -35,10 +35,10 @@ LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
 include $(BUILD_PREBUILT)
 
 LIBPOWERSTATS_SYMLINK := $(TARGET_OUT_SYSTEM_EXT)/priv-app/TurboAdapter/lib/arm64/libpowerstatshaldataprovider.so
-$(LIBPOWERSTATS): $(LOCAL_INSTALLED_MODULE)
+$(LIBPOWERSTATS_SYMLINK): $(LOCAL_INSTALLED_MODULE)
 	@echo "libpowerstatshaldataprovider link: $@"
 	@mkdir -p $(dir $@)
 	@rm -rf $@
 	$(hide) ln -sf /system_ext/lib64/libpowerstatshaldataprovider.so $@
 
-ALL_DEFAULT_INSTALLED_MODULES += $(LIBPOWERSTATS)
+ALL_DEFAULT_INSTALLED_MODULES += $(LIBPOWERSTATS_SYMLINK)
