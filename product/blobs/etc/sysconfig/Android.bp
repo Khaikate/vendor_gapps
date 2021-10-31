@@ -23,6 +23,14 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "game_overlay",
+    product_specific: true,
+    sub_dir: "sysconfig",
+    src: "game_overlay.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
     name: "google_build",
     product_specific: true,
     sub_dir: "sysconfig",

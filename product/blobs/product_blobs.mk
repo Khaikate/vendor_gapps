@@ -46,6 +46,7 @@ PRODUCT_PACKAGES += \
 # Sysconfig
 PRODUCT_PACKAGES += \
     allowlist_com.android.omadm.service \
+    game_overlay \
     google_build \
     google-hiddenapi-package-whitelist \
     google-staged-installer-whitelist \

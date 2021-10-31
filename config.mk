@@ -31,10 +31,8 @@ endif
 # Live Wallpapers
 ifeq ($(TARGET_INCLUDE_LIVE_WALLPAPERS),true)
 PRODUCT_PACKAGES += \
-    MicropaperPrebuilt \
-    WallpapersBReel2020 \
     PixelLiveWallpaperPrebuilt \
-    PixelWallpapers2020
+    MicropaperPrebuilt
 endif
 
 # Quick Tap
@@ -61,6 +59,7 @@ PRODUCT_PACKAGES += \
     MarkupGoogle \
     Photos \
     PixelThemesStub \
+    PixelWallpapers2021 \
     PrebuiltBugle \
     PrebuiltDeskClockGoogle \
     PrebuiltGoogleTelemetryTvp \
@@ -97,7 +96,7 @@ PRODUCT_PACKAGES += \
     HelpRtcPrebuilt \
     ImsServiceEntitlement \
     MaestroPrebuilt \
-    DevicePersonalizationPrebuiltPixel2020 \
+    DevicePersonalizationPrebuiltPixel2021 \
     MyVerizonServices \
     OdadPrebuilt \
     PartnerSetupPrebuilt \
