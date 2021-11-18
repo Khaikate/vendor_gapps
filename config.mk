@@ -67,8 +67,6 @@ PRODUCT_PACKAGES += \
     SoundPickerPrebuilt \
     TrichromeLibrary \
     TrichromeLibrary-Stub \
-    Tycho \
-    VZWAPNLib \
     WebViewGoogle \
     WebViewGoogle-Stub \
     talkback
@@ -97,7 +95,6 @@ PRODUCT_PACKAGES += \
     ImsServiceEntitlement \
     MaestroPrebuilt \
     DevicePersonalizationPrebuiltPixel2021 \
-    MyVerizonServices \
     OdadPrebuilt \
     PartnerSetupPrebuilt \
     Phonesky \
@@ -109,8 +106,6 @@ PRODUCT_PACKAGES += \
     SettingsIntelligenceGooglePrebuilt \
     SetupWizardPrebuilt \
     Showcase \
-    SprintDM \
-    SprintHM \
     TetheringEntitlement \
     TipsPrebuilt \
     TurboPrebuilt \
