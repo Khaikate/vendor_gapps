@@ -18,6 +18,7 @@
 
 LOCAL_PATH := $(call my-dir)
 
+ifneq ($(filter walleye taimen blueline crosshatch bonito sargo flame coral sunfish bramble redfin, $(TARGET_DEVICE)),)
 include $(CLEAR_VARS)
 LOCAL_MODULE := SprintDM
 LOCAL_MODULE_TAGS := optional
@@ -31,3 +32,4 @@ LOCAL_OPTIONAL_USES_LIBRARIES := com.android.omadm.radioconfig
 LOCAL_REQUIRED_MODULES := com.android.omadm.radioconfig
 LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
 include $(BUILD_PREBUILT)
+endif

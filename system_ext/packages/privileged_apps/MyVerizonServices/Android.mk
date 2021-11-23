@@ -18,6 +18,7 @@
 
 LOCAL_PATH := $(call my-dir)
 
+ifneq ($(filter walleye taimen blueline crosshatch bonito sargo flame coral sunfish bramble redfin, $(TARGET_DEVICE)),)
 include $(CLEAR_VARS)
 LOCAL_MODULE := MyVerizonServices
 LOCAL_MODULE_TAGS := optional
@@ -29,3 +30,4 @@ LOCAL_PRIVILEGED_MODULE := true
 LOCAL_OPTIONAL_USES_LIBRARIES := org.apache.http.legacy com.vzw.apnlib com.verizon.net verizon.net.sip com.verizon.provider com.qualcomm.qti.remoteSimlock.uimremotesimlocklibrary com.qualcomm.qti.remoteSimlock.manager.remotesimlockmanagerlibrary com.verizon.remoteSimlock.manager.remotesimlockmanagerlibrary com.verizon.remoteSimlock.remotesimlockservicelibrary
 LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
 include $(BUILD_PREBUILT)
+endif
