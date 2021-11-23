@@ -18,7 +18,7 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifneq ($(filter violet walleye taimen blueline crosshatch bonito sargo flame coral sunfish, $(TARGET_DEVICE)),)
+ifneq ($(filter walleye taimen blueline crosshatch bonito sargo flame coral sunfish, $(TARGET_DEVICE)),)
 
 include $(CLEAR_VARS)
 LOCAL_MODULE := SCONE
