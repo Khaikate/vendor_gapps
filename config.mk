@@ -38,7 +38,7 @@ endif
 # Quick Tap
 ifeq ($(TARGET_SUPPORTS_QUICK_TAP),true)
 PRODUCT_PACKAGES += \
-    columbus_gesture
+    quick_tap
 endif
 
 # product/app

@@ -135,10 +135,10 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
-    name: "columbus_gesture",
+    name: "quick_tap",
     product_specific: true,
     sub_dir: "sysconfig",
-    src: "columbus_gesture.xml",
+    src: "quick_tap.xml",
     filename_from_src: true,
 }
 
