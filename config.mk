@@ -112,7 +112,6 @@ PRODUCT_PACKAGES += \
     SprintDM \
     SprintHM \
     TetheringEntitlement \
-    TipsPrebuilt \
     TurboPrebuilt \
     USCCDM \
     Velvet \
