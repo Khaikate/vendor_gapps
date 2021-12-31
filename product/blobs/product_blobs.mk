@@ -52,6 +52,7 @@ PRODUCT_PACKAGES += \
     google-staged-installer-whitelist \
     google \
     nexus \
+    pixel_2016_exclusive \
     pixel_experience_2017 \
     pixel_experience_2018 \
     pixel_experience_2019_midyear \
