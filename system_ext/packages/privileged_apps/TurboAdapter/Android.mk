@@ -21,7 +21,7 @@ LOCAL_PATH := $(call my-dir)
 include $(CLEAR_VARS)
 LOCAL_MODULE := TurboAdapter
 LOCAL_MODULE_TAGS := optional
-ifneq ($(filter alioth apollo lmi blueline crosshatch bonito sargo flame coral sunfish bramble redfin, $(TARGET_DEVICE)),)
+ifneq ($(filter blueline crosshatch bonito sargo flame coral sunfish bramble barbet redfin, $(TARGET_DEVICE)),)
 LOCAL_SRC_FILES := TurboAdapter.apk
 else
 LOCAL_SRC_FILES := TurboAdapter_NoBatt.apk

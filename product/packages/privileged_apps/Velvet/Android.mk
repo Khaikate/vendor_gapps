@@ -21,7 +21,7 @@ LOCAL_PATH := $(call my-dir)
 include $(CLEAR_VARS)
 LOCAL_MODULE := Velvet
 LOCAL_MODULE_TAGS := optional
-ifneq ($(filter blueline crosshatch bonito sargo flame coral sunfish bramble redfin, $(TARGET_DEVICE)),)
+ifneq ($(filter blueline crosshatch bonito sargo flame coral sunfish bramble barbet redfin, $(TARGET_DEVICE)),)
 LOCAL_SRC_FILES := Velvet_nga.apk
 else
 LOCAL_SRC_FILES := Velvet.apk
