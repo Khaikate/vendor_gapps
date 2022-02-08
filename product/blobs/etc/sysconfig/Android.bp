@@ -173,3 +173,27 @@ prebuilt_etc {
     src: "preinstalled-packages-product-pixel-2017-and-newer.xml",
     filename_from_src: true,
 }
+
+prebuilt_etc {
+    name: "dreamliner",
+    product_specific: true,
+    sub_dir: "sysconfig",
+    src: "dreamliner.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "GoogleCamera_6gb_or_more_ram",
+    product_specific: true,
+    sub_dir: "sysconfig",
+    src: "GoogleCamera_6gb_or_more_ram.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "adaptivecharging",
+    product_specific: true,
+    sub_dir: "sysconfig",
+    src: "adaptivecharging.xml",
+    filename_from_src: true,
+}
