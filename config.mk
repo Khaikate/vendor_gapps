@@ -172,15 +172,6 @@ $(call inherit-product, vendor/gapps/product/blobs/product_blobs.mk)
 $(call inherit-product, vendor/gapps/system/blobs/system_blobs.mk)
 $(call inherit-product, vendor/gapps/system_ext/blobs/system-ext_blobs.mk)
 
-
-ifneq ($(filter flame coral sunfish bramble barbet redfin, $(TARGET_DEVICE)),)
+# Pixel Dependencies
 PRODUCT_PACKAGES += \
-    adaptivecharging \
-    GoogleCamera_6gb_or_more_ram \
-    NgaResources
-endif
-
-ifneq ($(filter blueline crosshatch flame coral redfin, $(TARGET_DEVICE)),)
-PRODUCT_PACKAGES += \
-    dreamliner
-endif
+    PixelDependencies
